@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: "${GYM_DB_URL:jdbc:mysql://localhost:3306/motion_gym?connectionTimeZone=Asia/Shanghai&characterEncoding=UTF-8}"
+    username: ${GYM_DB_USER:motion}
+    password: ${GYM_DB_PASSWORD:}
+    hikari:
+      connection-init-sql: "SET time_zone = '+08:00'"
+

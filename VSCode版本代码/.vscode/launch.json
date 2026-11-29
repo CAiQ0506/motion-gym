@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "动力馆 · 本地演示",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "com.motion.gym.GymApplication",
+      "projectName": "motion-gym",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "动力馆 · 智慧健身房",
+  "short_name": "动力馆",
+  "lang": "zh-CN",
+  "description": "选卡、课程预约、健身论坛和竞赛中心",
+  "start_url": "/m",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#f3f5ee",
+  "background_color": "#f7f8f2",
+  "icons": [
+    {"src":"/media/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"/media/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
